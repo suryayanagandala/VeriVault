@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="VariVault.Core/VariVault.Core.csproj" Id="03e5cbbc-e137-44e2-9a32-79441e91e404" />
+  <Project Path="VeriVault.Tests/VeriVault.Tests.csproj" Id="3e9ce1d5-54cd-44e1-8b32-56e000522e8a" />
   <Project Path="VeriVault.Web/VeriVault.Web.csproj" />
 </Solution>
